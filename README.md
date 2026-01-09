@@ -1,0 +1,2 @@
+# Django
+stock management system
