@@ -1,0 +1,117 @@
+
+
+
+    
+*{
+    padding:0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    width: 100%;
+}
+nav .logo{
+    font-size: 30px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin: 0px 10px;
+    align-items: center;
+      
+}
+
+.nav-links{
+    display: flex;
+    list-style:none ;
+    gap: 20px;
+}
+.nav-links li{
+    padding: 10px 10px;
+}
+.nav-links li:hover{
+    background-color: white;
+    border-radius: 7px;
+}
+.nav-links li a:hover{
+    text-decoration: underline 2px solid black;
+}
+.nav-links a{
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    color:darkslategrey(4, 19, 54);
+    transition: .5s ease in;
+    
+
+}
+.login-page{
+    background-image:url('./images/imageeee.avif') ;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.login-form{
+    border: 2px  solid black;
+    width: 350px;
+    padding: 30px 20px;
+    border-radius: 10px ;
+    backdrop-filter: blur(5px);
+    box-shadow: 3px 3px 12px;
+}
+.login-form h1{
+    text-align: center;
+}
+.form-input{
+    display: flex;
+    
+    margin: 15px 2px;
+    position: relative;
+    
+}
+.form-input input{
+    width: 100%;
+    padding: 7px;
+    border-radius:8px;
+    background-color: inherit;
+    border: 2px solid black;
+    
+
+}
+.form-input input::placeholder{
+    color:black;
+}
+
+.form-input i{
+    position: absolute;
+    right: 2px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.remember-forget{
+    display: flex;
+    justify-content: space-between;
+}
+.login-form a {
+    color:black;
+}
+.login-form .btn:hover{
+    background-color:rgb(191, 191, 226) ;
+    cursor: pointer;
+}
+.btn{
+    padding: 7px;
+    border: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: bisque;
+    width: 20%;
+    margin: 8px 0px;
+}
+

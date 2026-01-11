@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Home Page</title>
+    </head>
+    <body>
+        <h1>Register</h1>
+        <form>
+            <label>Full Name</label>
+            <input type="text"name="f_name">
+            <br><br>
+            <label>E-mail</label>
+            <input type="email"name="email">
+            <br><br>
+            <label>Gender</label>
+            <input type="radio" name="gender" value="male">
+            <label>Male</label>
+            <input type="radio" name="gender" value="female">
+            <label>female</label>
+            <br><br>
+            <label>Date of Birth</label>
+            <input type="date" name="dob">
+            <br><br>
+            <label>Age</label>
+            <input type="number" name="age" min="18" max="28">
+            <br><br>
+            <label>Profile picture</label>
+            <input type="file" name="pic">
+            <br><br>
+            <label>Language known</label>
+            <input type="Checkbox" name="language[]" valu="Eng">
+            <label>English</label>
+            <br><br>
+            <label>District</label>
+            <select name="district">
+                <option value="EKM">Ernakulam</option>
+                <option value="KTM">Kottayam</option>
+                <option value="THR">Thrissur</option>
+            </select>
+            <br><br>
+            <input type="submit" value="Register">
+               </form>
+    </body>
+</html>

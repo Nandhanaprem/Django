@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section id="movie-list">
+    </section>
+
+    <script>
+        let movies=[
+            {
+            "#TITLE":"Spider-Man",
+            "#Year":2002,    
+            }
+
+        ]
+        let movie_section=document.getElementById("movie-list")
+        movies.forEach((movie)=>{
+            let content=document.createElement(`p`)
+            content.innerHTML=`${movie["#TITLE"]}`
+            
+            movie_section.appendChild(content)
+        })
+
+        
+        
+    </script>
+</body>
+</html>

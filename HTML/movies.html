@@ -1,0 +1,57 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .card{
+            width: 200px;
+            border: 1px solid black;
+        }
+        .card .image{
+            width: 200px;
+            height: 250px;
+        }
+        #movie-list{
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content:center ;
+            
+
+    
+    
+        }
+
+    </style>
+</head>
+<body>
+    <div id="movie">
+        <setion id="movie-list">
+
+        </setion>
+    </div>
+
+    <script>
+        let movie_section= document.getElementById("movie-list")
+        fetch("https://imdb.iamidiotareyoutoo.com/search?q=Fast and furious")
+        .then((response)=>response.json())
+        .then((response)=>response.description.forEach((movie)=>{
+            let content=document.createElement('div')
+            content.className="card"
+            content.innerHTML=`
+            <img src="${movie[`#IMG_POSTER`]}" class=image>
+            <h4>${movie[`#TITLE`]}</h4>
+
+                `
+                movie_section.appendChild(content)
+        }
+
+        ))
+    </script>
+</body>
+</html>
